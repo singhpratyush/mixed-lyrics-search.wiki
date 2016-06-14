@@ -12,3 +12,5 @@ To build proper search results, we need to know what a user searched for and wha
     Number of results presented.
 * `id`  
     The ID of song user selected.
+
+As a result, you will get a HTML5 code that will redirect you to the page of the song.
