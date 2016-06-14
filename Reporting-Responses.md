@@ -8,7 +8,7 @@ To build proper search results, we need to know what a user searched for and wha
     IDs that were presented to the user.
 * `page`  
     The page on which the user clicked the result.
-* `number`
+* `number`  
     Number of results presented.
 * `id`  
     The ID of song user selected.
