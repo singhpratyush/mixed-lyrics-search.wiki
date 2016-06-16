@@ -3,7 +3,7 @@
 To get results for a search query, make a **GET** request at `/api` with parameters as mentioned below - 
 
 * `search_param`  
-    The search parameter. Supports [term prefixes](../Term-Prefixes).
+    The search parameter. Supports [term prefixes](Term-Prefixes).
 * `page`  
     Page number of the result.
 * `number`  
