@@ -6,7 +6,7 @@ To get results for a search query, make a **GET** request at `/api` with paramet
     The search parameter. Supports [term prefixes](../Term-Prefixes).
 * `page`  
     Page number of the result.
-* `number`
+* `number`  
     Number of search results to be fetched.
 
 
