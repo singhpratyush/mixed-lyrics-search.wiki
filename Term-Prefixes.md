@@ -7,7 +7,7 @@ Term prefixes are used to identify different fields and search them in Xapian. T
     For title of song.
 * `movie`  
     For album/movie name.
-* `lyrics'  
+* `lyrics`  
     For lyrics.
 * `singers`  
     For singers' name.
